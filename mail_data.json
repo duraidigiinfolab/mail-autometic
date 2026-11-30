@@ -1,136 +1,4 @@
 {
-    "gmail_28970": {
-        "account": "gmail",
-        "uid": "28970",
-        "timestamp": 1793327990,
-        "date_str": "2026-10-30 02:39:50+00:00",
-        "sender": "notifications_jiofiber@jio.com",
-        "subject": "Services barred for JioAirFiber connection with JioFixedVoice\r\n Number +914652317160",
-        "snippet": "Could not extract body.",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_28972": {
-        "account": "gmail",
-        "uid": "28972",
-        "timestamp": 1793331807,
-        "date_str": "2026-10-30 03:43:27+00:00",
-        "sender": "\"nse_alerts\" <nse_alerts@nse.co.in>",
-        "subject": "Funds/Securities Balance",
-        "snippet": "<html>  <head></head>  <body> \t<p>Dear Investor,</p> \t<p>With reference to NSE circulars NSE/INSP/***** dated December 17, *****, and NSE/INSP/***** dated December 28, *****, Trading members are required to upload clients' securities balance on a daily basis.</p> \t<p>Further, with reference to ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_28973": {
-        "account": "gmail",
-        "uid": "28973",
-        "timestamp": 1793334479,
-        "date_str": "2026-10-30 04:27:59+00:00",
-        "sender": "Team Policybazaar",
-        "subject": "[Important] #PayNow for your policy renewal - (Reference Id - 795005979)",
-        "snippet": "                                                                                                                                                                                                                                                   Hi Rakesh  Annadurai, Conti",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_28975": {
-        "account": "gmail",
-        "uid": "28975",
-        "timestamp": 1793335767,
-        "date_str": "2026-10-30 04:49:27+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "***** is the OTP to login to iLens.",
-        "snippet": "***** is the OTP to login to iLens. DO NOT disclose it to anyone.  Best Regards, ICICI Bank. ",
-        "status": "CLASSIFIED",
-        "category": "OTP",
-        "decision": "KEEP"
-    },
-    "gmail_28976": {
-        "account": "gmail",
-        "uid": "28976",
-        "timestamp": 1793343503,
-        "date_str": "2026-10-30 06:58:23+00:00",
-        "sender": "InstaMoney <noreply@lendenclub.com>",
-        "subject": "Action Required: Your InstaMoney EMI is Due Soon",
-        "snippet": "Could not extract body.",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_28977": {
-        "account": "gmail",
-        "uid": "28977",
-        "timestamp": 1793346671,
-        "date_str": "2026-10-30 07:51:11+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Request has been approved",
-        "snippet": "Your modification request has been approved, kindly get in touch with your relationship manager ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_28978": {
-        "account": "gmail",
-        "uid": "28978",
-        "timestamp": 1793353751,
-        "date_str": "2026-10-30 09:49:11+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "***** is the OTP to login to iLens.",
-        "snippet": "***** is the OTP to login to iLens. DO NOT disclose it to anyone.  Best Regards, ICICI Bank. ",
-        "status": "CLASSIFIED",
-        "category": "OTP",
-        "decision": "KEEP"
-    },
-    "gmail_28979": {
-        "account": "gmail",
-        "uid": "28979",
-        "timestamp": 1793357706,
-        "date_str": "2026-10-30 10:55:06+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Mortgage Loan Application 773100080109: Query Resolved",
-        "snippet": "Dear JEYARAMAN,  Please find below the details of the query which has been resolved:  Customer Name: UMA MAHESWARAN M Application No.: 773100080109  Category: Underwriting  Sub Category: Raise Internally   Sub Category Details: Clarification required Title :STO QUERIES  Assigned User: *****",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_28981": {
-        "account": "gmail",
-        "uid": "28981",
-        "timestamp": 1793367139,
-        "date_str": "2026-10-30 13:32:19+00:00",
-        "sender": "ICICI PRUDENTIAL AMC",
-        "subject": "Half-Yearly unaudited financial statements of ICICI Prudential Mutual Fund Schemes for period ended 30th September *****",
-        "snippet": "Untitled Document                                                                                                                                                                                                                                                                    ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_28982": {
-        "account": "gmail",
-        "uid": "28982",
-        "timestamp": 1793373735,
-        "date_str": "2026-10-30 15:22:15+00:00",
-        "sender": "ICICI Bank <services@custcomm.icici.bank.in>",
-        "subject": "Pause. Check *****. Answer.",
-        "snippet": "***** hai, Safe hai  Dear Rakesh A,  All calls from ICICI Bank will always be from numbers beginning with ***** and can be trusted. Numbers beginning with ***** are used for official and legitimate communication.  This has been introduced as guided by the Telecom Regulatory Authority of India",
-        "status": "CLASSIFIED",
-        "category": "Security",
-        "decision": "KEEP"
-    },
-    "gmail_28984": {
-        "account": "gmail",
-        "uid": "28984",
-        "timestamp": 1793385539,
-        "date_str": "2026-10-30 18:38:59+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Request has been approved",
-        "snippet": "Your modification request has been approved, kindly get in touch with your relationship manager ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
     "gmail_28988": {
         "account": "gmail",
         "uid": "28988",
@@ -2699,30 +2567,6 @@
         "category": "Important",
         "decision": "KEEP"
     },
-    "gmail_29394": {
-        "account": "gmail",
-        "uid": "29394",
-        "timestamp": 1795749128,
-        "date_str": "2026-11-27 03:12:08+00:00",
-        "sender": "ICICI Life Insurance <service@icicilife.com>",
-        "subject": "Khush to Be Recognised for Excellence in Digital Customer Experience at the ET BFSI FinNext Awards ***** \ud83c\udfc6",
-        "snippet": "Could not extract body.",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
-    "gmail_29395": {
-        "account": "gmail",
-        "uid": "29395",
-        "timestamp": 1795752191,
-        "date_str": "2026-11-27 04:03:11+00:00",
-        "sender": "Team Wint Wealth <info@updates.wintwealth.com>",
-        "subject": "Live now: Earn 11.75% YTM with 3 months bond ",
-        "snippet": "<!DOCTYPE html><html xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" lang=\"en\"><head><title></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><!--[if mso]> <xml><w:W",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
     "gmail_29396": {
         "account": "gmail",
         "uid": "29396",
@@ -2746,18 +2590,6 @@
         "status": "CLASSIFIED",
         "category": "OTP",
         "decision": "KEEP"
-    },
-    "gmail_29398": {
-        "account": "gmail",
-        "uid": "29398",
-        "timestamp": 1795758865,
-        "date_str": "2026-11-27 05:54:25+00:00",
-        "sender": "Google Play <googleplaypromo-noreply@google.com>",
-        "subject": "Save up to \u20b98,000 with your offer from Google Play",
-        "snippet": "<https://c.gle/AGSJxQx7OHHZCgYe2DACvM5L0rasNBOwNo9c8DbndbeLcVuLisIX7HMJngDdEXkU489Jy4e1zAjfpQtrPBIPbv1yPz2OTGKJKnbK7bO13Bsqz6Gw9q7qg2TAPjlVGNx-lRyhT5hkGYc>  <https://c.gle/AGSJxQwkaoaQYOVZ4dPgfMAmSPiQ9VHNI3y1jlj_OQWOkX4BKXXz4pdSpVaTd4jF2kUR9HHUuUx7ErpUAQ_kK4nrpK79U3zwaMJMy6I2qCkDRfkT_QIJ32NiQyEyLX",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
     },
     "gmail_29399": {
         "account": "gmail",
@@ -2794,18 +2626,6 @@
         "status": "CLASSIFIED",
         "category": "Important",
         "decision": "KEEP"
-    },
-    "gmail_29402": {
-        "account": "gmail",
-        "uid": "29402",
-        "timestamp": 1795785838,
-        "date_str": "2026-11-27 13:23:58+00:00",
-        "sender": "Bajaj Finserv Mutual Fund",
-        "subject": "Are you keeping up with India's changing business cycles?",
-        "snippet": "                                                                              --Click Here to unsubscribe from this newsletter.  ",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
     },
     "gmail_29403": {
         "account": "gmail",
@@ -2914,5 +2734,53 @@
         "status": "CLASSIFIED",
         "category": "Important",
         "decision": "KEEP"
+    },
+    "gmail_29412": {
+        "account": "gmail",
+        "uid": "29412",
+        "timestamp": 1795922209,
+        "date_str": "2026-11-29 03:16:49+00:00",
+        "sender": "\"alert @ icici . bank . in\" <alert@icici.bank.in>",
+        "subject": "Transaction alert for your ICICI Bank debit card",
+        "snippet": "Dear Customer,  Greetings from ICICI Bank.  Cash Withdrawal of Rs. 1,000.00 has been made at an ATM using your Debit Card linked to Account XX806 on 29-Nov-26. Info: NFS*CASH WDL*63.  The Available Balance in your Account is Rs. 491.72.  In case you have not done this transaction, please cal",
+        "status": "CLASSIFIED",
+        "category": "Important",
+        "decision": "KEEP"
+    },
+    "gmail_29413": {
+        "account": "gmail",
+        "uid": "29413",
+        "timestamp": 1795936096,
+        "date_str": "2026-11-29 07:08:16+00:00",
+        "sender": "InstaMoney <noreply@lendenclub.com>",
+        "subject": "Action Required: Your InstaMoney EMI is Due Soon",
+        "snippet": "Could not extract body.",
+        "status": "CLASSIFIED",
+        "category": "Important",
+        "decision": "KEEP"
+    },
+    "gmail_29414": {
+        "account": "gmail",
+        "uid": "29414",
+        "timestamp": 1795937678,
+        "date_str": "2026-11-29 07:34:38+00:00",
+        "sender": "Team Wint Wealth <info@updates.wintwealth.com>",
+        "subject": "Earn 0.25% additional returns on 1st December! ",
+        "snippet": "<!DOCTYPE html><html xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" lang=\"en\"><head><title></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><!--[if mso]> <xml><w:W",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29415": {
+        "account": "gmail",
+        "uid": "29415",
+        "timestamp": 1795951342,
+        "date_str": "2026-11-29 11:22:22+00:00",
+        "sender": "Stable Money <announcements@stablemoney.in>",
+        "subject": "rakesh, got 2 minutes?",
+        "snippet": "<!DOCTYPE html>  <html lang=\"en\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\"> <head> <title></title> <meta content=\"text/html; charset=utf-8\" http-equiv=\"Content-Type\"/> <meta content=\"width=device-width,initial-scale=1\" name=\"viewport\"/> <!--[if ",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
     }
 }
