@@ -1,196 +1,4 @@
 {
-    "gmail_29089": {
-        "account": "gmail",
-        "uid": "29089",
-        "timestamp": 1793932237,
-        "date_str": "2026-11-06 02:30:37+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Succesful Payment By ANITHA SOUZA",
-        "snippet": "Dear RAKESH ANNADURAI, Fee payment for case 773100128468 has been done by ANITHA SOUZA successfully, please process the case further.  Sincerely,  Team ICICI Bank   This is a system-generated e-mail. Please do not reply to this e-mail. ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29090": {
-        "account": "gmail",
-        "uid": "29090",
-        "timestamp": 1793932895,
-        "date_str": "2026-11-06 02:41:35+00:00",
-        "sender": "\"nse_alerts\" <nse_alerts@nse.co.in>",
-        "subject": "Funds/Securities Balance",
-        "snippet": "<html>  <head></head>  <body> \t<p>Dear Investor,</p> \t<p>With reference to NSE circulars NSE/INSP/***** dated December 17, *****, and NSE/INSP/***** dated December 28, *****, Trading members are required to upload clients' securities balance on a daily basis.</p> \t<p>Further, with reference to ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29095": {
-        "account": "gmail",
-        "uid": "29095",
-        "timestamp": 1793942744,
-        "date_str": "2026-11-06 05:25:44+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "***** is the OTP to login to iLens.",
-        "snippet": "***** is the OTP to login to iLens. DO NOT disclose it to anyone.  Best Regards, ICICI Bank. ",
-        "status": "CLASSIFIED",
-        "category": "OTP",
-        "decision": "KEEP"
-    },
-    "gmail_29096": {
-        "account": "gmail",
-        "uid": "29096",
-        "timestamp": 1793950405,
-        "date_str": "2026-11-06 07:33:25+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Request has been approved",
-        "snippet": "Your modification request has been approved, kindly get in touch with your relationship manager ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29098": {
-        "account": "gmail",
-        "uid": "29098",
-        "timestamp": 1793954513,
-        "date_str": "2026-11-06 08:41:53+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "***** is the OTP to login to iLens.",
-        "snippet": "***** is the OTP to login to iLens. DO NOT disclose it to anyone.  Best Regards, ICICI Bank. ",
-        "status": "CLASSIFIED",
-        "category": "OTP",
-        "decision": "KEEP"
-    },
-    "gmail_29100": {
-        "account": "gmail",
-        "uid": "29100",
-        "timestamp": 1793960228,
-        "date_str": "2026-11-06 10:17:08+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Request has been approved",
-        "snippet": "Your modification request has been approved, kindly get in touch with your relationship manager ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29101": {
-        "account": "gmail",
-        "uid": "29101",
-        "timestamp": 1793962132,
-        "date_str": "2026-11-06 10:48:52+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Mortgage Loan Application 7781639182: Sanction Letter",
-        "snippet": "Dear MS. JENISHKA  VENTIN JOHN,   Sanction letter for your ICICI Bank Mortgage Loan Application number 7781639182 has been sent. Click here https://loans.icici.bank.in/TrackMyLoan/#/ to download the same from Documents Section.  In case of any query you can contact your Relationship Manager SHAJ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29102": {
-        "account": "gmail",
-        "uid": "29102",
-        "timestamp": 1793962140,
-        "date_str": "2026-11-06 10:49:00+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Mortgage Loan Application 7781639182: Sanction Letter",
-        "snippet": "Dear MS. JENISHKA  VENTIN JOHN,   Sanction letter for your ICICI Bank Mortgage Loan Application number 7781639182 has been sent. Click here https://loans.icici.bank.in/TrackMyLoan/#/ to download the same from Documents Section.  In case of any query you can contact your Relationship Manager SHAJ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29104": {
-        "account": "gmail",
-        "uid": "29104",
-        "timestamp": 1793969892,
-        "date_str": "2026-11-06 12:58:12+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Mortgage Loan Application 7781639182: Query Assigned",
-        "snippet": "Could not extract body.",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29105": {
-        "account": "gmail",
-        "uid": "29105",
-        "timestamp": 1793970019,
-        "date_str": "2026-11-06 13:00:19+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Request has been approved",
-        "snippet": "Your modification request has been approved, kindly get in touch with your relationship manager ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29106": {
-        "account": "gmail",
-        "uid": "29106",
-        "timestamp": 1793973133,
-        "date_str": "2026-11-06 13:52:13+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Request has been approved",
-        "snippet": "Your modification request has been approved, kindly get in touch with your relationship manager ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29107": {
-        "account": "gmail",
-        "uid": "29107",
-        "timestamp": 1793973829,
-        "date_str": "2026-11-06 14:03:49+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "***** is the OTP to login to iLens.",
-        "snippet": "***** is the OTP to login to iLens. DO NOT disclose it to anyone.  Best Regards, ICICI Bank. ",
-        "status": "CLASSIFIED",
-        "category": "OTP",
-        "decision": "KEEP"
-    },
-    "gmail_29108": {
-        "account": "gmail",
-        "uid": "29108",
-        "timestamp": 1793974345,
-        "date_str": "2026-11-06 14:12:25+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Mortgage Loan Application 7781639182: Query Assigned",
-        "snippet": "Could not extract body.",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29109": {
-        "account": "gmail",
-        "uid": "29109",
-        "timestamp": 1793974397,
-        "date_str": "2026-11-06 14:13:17+00:00",
-        "sender": "\"alert @ icici . bank . in\" <alert@icici.bank.in>",
-        "subject": "Transaction alert for your ICICI Bank debit card",
-        "snippet": "Dear Customer,  Greetings from ICICI Bank.  Cash Withdrawal of Rs. 500.00 has been made at an ATM using your Debit Card linked to Account XX806 on 06-Nov-26. Info: CAM*61351HRY*CA.  The Available Balance in your Account is Rs. 5,374.72.  In case you have not done this transaction, please cal",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29111": {
-        "account": "gmail",
-        "uid": "29111",
-        "timestamp": 1793986463,
-        "date_str": "2026-11-06 17:34:23+00:00",
-        "sender": "Interactive Brokers Client Services <donotreply@email.interactivebrokers.com>",
-        "subject": "Disclosures Notice",
-        "snippet": "Dear Client, In accordance with our regulatory obligations, we are sending you a set of agreements and disclosures that may be applicable to your IBKR account. This is a standard packet provided online, so it may include agreements and disclosures related to trading permissions or capabilities you ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29112": {
-        "account": "gmail",
-        "uid": "29112",
-        "timestamp": 1794012124,
-        "date_str": "2026-11-07 00:42:04+00:00",
-        "sender": "\"ICICI Prudential Mutual Fund\" <enq_P@camsonline.com>",
-        "subject": "Folio ***** - Processing of systematic Purchase in ICICI Prudential Mutual Fund",
-        "snippet": "<HTML><BODY> <FONT face=\"Verdana, Arial, Helvetica\" size=-1>      <!DOCTYPE html> <html lang=\"en\">   <head>     <meta charset=\"UTF-8\" />     <title>ICIC</title>   </head>   <body>     <!-- partial:index.partial.html -->     <!DOCTYPE html>     <html       lang=\"en\"       xmlns=\"http:",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
     "gmail_29114": {
         "account": "gmail",
         "uid": "29114",
@@ -2519,18 +2327,6 @@
         "category": "Important",
         "decision": "KEEP"
     },
-    "gmail_29488": {
-        "account": "gmail",
-        "uid": "29488",
-        "timestamp": 1796355934,
-        "date_str": "2026-12-04 03:45:34+00:00",
-        "sender": "Team Wint Wealth <info@updates.wintwealth.com>",
-        "subject": "Live now: Earn 11% YTM with 90 days bond ",
-        "snippet": "<!DOCTYPE html><html xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" lang=\"en\"><head><title></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><!--[if mso]> <xml><w:W",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
     "gmail_29489": {
         "account": "gmail",
         "uid": "29489",
@@ -2555,18 +2351,6 @@
         "category": "OTP",
         "decision": "KEEP"
     },
-    "gmail_29491": {
-        "account": "gmail",
-        "uid": "29491",
-        "timestamp": 1796361001,
-        "date_str": "2026-12-04 05:10:01+00:00",
-        "sender": "\"Nippon Life India Asset Management Limited\" <nimfupdates@campaign1.nipponindia.email>",
-        "subject": "Dear undefined, golden dunes, timeless wonders and a journey to remember! \ud83c\udf88Start your SIP now!",
-        "snippet": "---------------------------------------------------------------------------- To view this message in HTML format, click here:  https://t2.campaign1.nipponindia.email/r/?id=t82298893,1eb89f,cf9a9&e=cDE9JTQwJTJCbnc2akR0OTNoVzd2cGNBV3ptUmRtZTdIVEpFTjd6V2RMWTlpaU02VEc4JTNE&s=jbR5EgeQ3cnNBuuv3emS1Mg4gn",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
     "gmail_29492": {
         "account": "gmail",
         "uid": "29492",
@@ -2578,18 +2362,6 @@
         "status": "CLASSIFIED",
         "category": "OTP",
         "decision": "KEEP"
-    },
-    "gmail_29493": {
-        "account": "gmail",
-        "uid": "29493",
-        "timestamp": 1796366246,
-        "date_str": "2026-12-04 06:37:26+00:00",
-        "sender": "\"Zype\" <notification@mailer.getzype.com>",
-        "subject": "RAKESH, get a fresh Zype loan offer today",
-        "snippet": "<!doctype html><html xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" lang=\"en\"><head><title></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><!--[if mso]> <xml><w:Wo",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
     },
     "gmail_29494": {
         "account": "gmail",
@@ -2615,30 +2387,6 @@
         "category": "OTP",
         "decision": "KEEP"
     },
-    "gmail_29496": {
-        "account": "gmail",
-        "uid": "29496",
-        "timestamp": 1796378770,
-        "date_str": "2026-12-04 10:06:10+00:00",
-        "sender": "digibank Connect <digibankconnect@dbs.com>",
-        "subject": "Top up your gap in Monthly Avg Balance, save on Fees | Here's to\r\n successful relationships!",
-        "snippet": "Could not extract body.",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
-    "gmail_29497": {
-        "account": "gmail",
-        "uid": "29497",
-        "timestamp": 1796382816,
-        "date_str": "2026-12-04 11:13:36+00:00",
-        "sender": "ChatGPT <noreply@email.openai.com>",
-        "subject": "Simplify tax preparation with ChatGPT",
-        "snippet": "<!DOCTYPE html> <html dir=\"ltr\"> <head>                     <meta charset=\"utf-8\">   <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\">   <title></title>   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">      <meta name=\"color-scheme\" content=\"light dark only\">",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
     "gmail_29498": {
         "account": "gmail",
         "uid": "29498",
@@ -2651,30 +2399,6 @@
         "category": "Important",
         "decision": "KEEP"
     },
-    "gmail_29499": {
-        "account": "gmail",
-        "uid": "29499",
-        "timestamp": 1796393699,
-        "date_str": "2026-12-04 14:14:59+00:00",
-        "sender": "ICICI Life Insurance",
-        "subject": "How much life cover is right for you?",
-        "snippet": "To view this email message, open it in a program that understands HTML!  ",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
-    "gmail_29500": {
-        "account": "gmail",
-        "uid": "29500",
-        "timestamp": 1796400213,
-        "date_str": "2026-12-04 16:03:33+00:00",
-        "sender": "\"AI Inner Circle\" <aiinnercircle@mail.beehiiv.com>",
-        "subject": "ChatGPT's dots go global, and Claude hits your wrist",
-        "snippet": "View image: (https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/*****-c3d3-447d-81fb-f75104a9c784/bee_AIIC.png?t=1780567280) Caption:   View image: (https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,q",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
     "gmail_29501": {
         "account": "gmail",
         "uid": "29501",
@@ -2686,30 +2410,6 @@
         "status": "CLASSIFIED",
         "category": "Important",
         "decision": "KEEP"
-    },
-    "gmail_29502": {
-        "account": "gmail",
-        "uid": "29502",
-        "timestamp": 1796419478,
-        "date_str": "2026-12-04 21:24:38+00:00",
-        "sender": "\"Indeed\" <donotreply@match.indeed.com>",
-        "subject": "Loan Processing Officer @ Tekessence Software Solutions Pvt Ltd",
-        "snippet": "Hi Rakesh,  Your experience as a home loan executive could be a great match for this Loan Processing Officer role. Tekessence Software Solutions offers a flexible schedule, leave encashment, and the option to work from home. If you're interested in this opportunity, you can apply now or view the job",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
-    "gmail_29503": {
-        "account": "gmail",
-        "uid": "29503",
-        "timestamp": 1796431105,
-        "date_str": "2026-12-05 00:38:25+00:00",
-        "sender": "\"Zerodha\" <noreply-coin@qmailer.zerodha.net>",
-        "subject": "Coin by Zerodha \u2014 Updates \u2014 05-12-*****",
-        "snippet": "<!doctype html> <html>     <head>         <meta charset=\"utf-8\" />         <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />         <title>Coin ver 3.0</title>         <style>             body {                 font-family: HelveticaNeue, Helvetica, arial, sans-serif; ",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
     },
     "gmail_29504": {
         "account": "gmail",
@@ -2902,5 +2602,77 @@
         "status": "CLASSIFIED",
         "category": "Important",
         "decision": "KEEP"
+    },
+    "gmail_29520": {
+        "account": "gmail",
+        "uid": "29520",
+        "timestamp": 1796535324,
+        "date_str": "2026-12-06 05:35:24+00:00",
+        "sender": "\"Zype\" <notification@mailer.getzype.com>",
+        "subject": "Up to Rs.2,00,000 starting at just 1.5% a month",
+        "snippet": "<!doctype html><html xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" lang=\"en\"><head><title></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><!--[if mso]> <xml><w:Wo",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29521": {
+        "account": "gmail",
+        "uid": "29521",
+        "timestamp": 1796543588,
+        "date_str": "2026-12-06 07:53:08+00:00",
+        "sender": "Stable Money <announcements@stablemoney.in>",
+        "subject": "75 years old. 3 months in Europe. ",
+        "snippet": "<!DOCTYPE html>  <html lang=\"en\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\"> <head> <title></title> <meta content=\"text/html; charset=utf-8\" http-equiv=\"Content-Type\"/> <meta content=\"width=device-width,initial-scale=1\" name=\"viewport\"/> <!--[if ",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29522": {
+        "account": "gmail",
+        "uid": "29522",
+        "timestamp": 1796548815,
+        "date_str": "2026-12-06 09:20:15+00:00",
+        "sender": "ICICI Life Insurance",
+        "subject": "Missed the New fund launch? Don\u2019t miss the opportunity",
+        "snippet": "ICICI Life Signature Pension                                                                                                                                                                                                                                                  ",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29523": {
+        "account": "gmail",
+        "uid": "29523",
+        "timestamp": 1796557977,
+        "date_str": "2026-12-06 11:52:57+00:00",
+        "sender": "Policybazaar <info@engage.policybazaar.com>",
+        "subject": "What if the trigger is already in your bedroom?",
+        "snippet": "<!DOCTYPE html>  <html lang=\"en\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\"><head><title></title><meta content=\"text/html; charset=utf-8\" http-equiv=\"Content-Type\"/><meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\"/><!--[if mso]> ",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29524": {
+        "account": "gmail",
+        "uid": "29524",
+        "timestamp": 1796590173,
+        "date_str": "2026-12-06 20:49:33+00:00",
+        "sender": "ICICI LIFE INSURANCE <service@icicilife.com>",
+        "subject": "Could Your Premium Payments Be at Risk? Here's How to Stay\r\n Protected",
+        "snippet": "Could not extract body.",
+        "status": "CLASSIFIED",
+        "category": "Important",
+        "decision": "KEEP"
+    },
+    "gmail_29525": {
+        "account": "gmail",
+        "uid": "29525",
+        "timestamp": 1796594203,
+        "date_str": "2026-12-06 21:56:43+00:00",
+        "sender": "ICICI LIFE INSURANCE <service@icicilife.com>",
+        "subject": "Khush to Share Some Award-Winning Khushiyaan! | Recognised at the\r\n World Fintech Awards *****",
+        "snippet": "Could not extract body.",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
     }
 }
