@@ -1,112 +1,4 @@
 {
-    "gmail_29263": {
-        "account": "gmail",
-        "uid": "29263",
-        "timestamp": 1794832877,
-        "date_str": "2026-11-16 12:41:17+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Login - Mortgage Loan Application number IHL_489821320180238 - MANUEL\r\n AROCKIARAJ MANUEL AROCKIARAJ J",
-        "snippet": "Dear Partner,     Mortgage Loan Application number IHL_489821320180238 of MANUEL AROCKIARAJ MANUEL AROCKIARAJ J submitted by you is received in TN Thirunelveli Madurai Road.    You can check the status on Link https://bit.ly/35rp3ay    Sincerely, Team ICICI Bank  This is a system-generated e",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29264": {
-        "account": "gmail",
-        "uid": "29264",
-        "timestamp": 1794833697,
-        "date_str": "2026-11-16 12:54:57+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Login - Mortgage Loan Application number IHL_489821320170436 - R\r\n JESURAJA SELVESTER",
-        "snippet": "Dear Partner,     Mortgage Loan Application number IHL_489821320170436 of R JESURAJA SELVESTER submitted by you is received in TN Thirunelveli Madurai Road.    You can check the status on Link https://bit.ly/35rp3ay    Sincerely, Team ICICI Bank  This is a system-generated e-mail. Please do ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29265": {
-        "account": "gmail",
-        "uid": "29265",
-        "timestamp": 1794834473,
-        "date_str": "2026-11-16 13:07:53+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "***** is the OTP to login to iLens.",
-        "snippet": "***** is the OTP to login to iLens. DO NOT disclose it to anyone.  Best Regards, ICICI Bank. ",
-        "status": "CLASSIFIED",
-        "category": "OTP",
-        "decision": "KEEP"
-    },
-    "gmail_29266": {
-        "account": "gmail",
-        "uid": "29266",
-        "timestamp": 1794835828,
-        "date_str": "2026-11-16 13:30:28+00:00",
-        "sender": "\"alert @ icici . bank . in\" <alert@icici.bank.in>",
-        "subject": "Transaction alert for your ICICI Bank debit card",
-        "snippet": "Dear Customer,  Greetings from ICICI Bank.  A purchase of Rs. 300.00 has been made using your Debit Card linked to ICICI Bank Account XX806 on 16-Nov-26. Info: VPS*S ASIRVATHA.  The Available Balance in your account is Rs. 23,624.72.  In case you have not done this transaction, please call o",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29267": {
-        "account": "gmail",
-        "uid": "29267",
-        "timestamp": 1794836530,
-        "date_str": "2026-11-16 13:42:10+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "***** is the OTP to login to iLens.",
-        "snippet": "***** is the OTP to login to iLens. DO NOT disclose it to anyone.  Best Regards, ICICI Bank. ",
-        "status": "CLASSIFIED",
-        "category": "OTP",
-        "decision": "KEEP"
-    },
-    "gmail_29268": {
-        "account": "gmail",
-        "uid": "29268",
-        "timestamp": 1794840969,
-        "date_str": "2026-11-16 14:56:09+00:00",
-        "sender": "alerts@hdfcbank.bank.in",
-        "subject": "View: Account update for your HDFC Bank A/c",
-        "snippet": "Could not extract body.",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29269": {
-        "account": "gmail",
-        "uid": "29269",
-        "timestamp": 1794842218,
-        "date_str": "2026-11-16 15:16:58+00:00",
-        "sender": "digitalservices@icici.bank.in",
-        "subject": "ICICI Bank - One-Time Password (OTP)",
-        "snippet": "Dear Customer,<br/><br/>  ***** is the One Time Password (OTP) to access Do-It-Yourself platform.<br/><br/>  Please note that the OTP is valid for 3 Minutes only.<br/><br/>  Never share your OTP, URN, CVV or passwords with anyone even if the person claims to be a Bank employee.<br/><br/>  I",
-        "status": "CLASSIFIED",
-        "category": "OTP",
-        "decision": "KEEP"
-    },
-    "gmail_29271": {
-        "account": "gmail",
-        "uid": "29271",
-        "timestamp": 1794845207,
-        "date_str": "2026-11-16 16:06:47+00:00",
-        "sender": "Team Policybazaar",
-        "subject": "Premium payment reminder - PayNow (Policy No : K4786093)",
-        "snippet": "                                                                                                                                                                                                                                              Its about future of your famil",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29273": {
-        "account": "gmail",
-        "uid": "29273",
-        "timestamp": 1794864681,
-        "date_str": "2026-11-16 21:31:21+00:00",
-        "sender": "<noreply@icici.bank.in>",
-        "subject": "Update about your ICICI Bank Credit Card application 29012498686",
-        "snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/*****/xhtml\">   <head>     <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />     <title>ICICI Bank Online</title>     <meta http",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
     "gmail_29275": {
         "account": "gmail",
         "uid": "29275",
@@ -2399,18 +2291,6 @@
         "category": "Important",
         "decision": "KEEP"
     },
-    "gmail_29646": {
-        "account": "gmail",
-        "uid": "29646",
-        "timestamp": 1797246225,
-        "date_str": "2026-12-14 11:03:45+00:00",
-        "sender": "Team OneCard <notify@getonecard.app>",
-        "subject": "New year, new way to pay bills!",
-        "snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/*****/xhtml\"> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" /> <meta name=\"viewport\" content=\"width=device-width, in",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
     "gmail_29647": {
         "account": "gmail",
         "uid": "29647",
@@ -2434,18 +2314,6 @@
         "status": "CLASSIFIED",
         "category": "Important",
         "decision": "KEEP"
-    },
-    "gmail_29649": {
-        "account": "gmail",
-        "uid": "29649",
-        "timestamp": 1797254534,
-        "date_str": "2026-12-14 13:22:14+00:00",
-        "sender": "HCL GUVI",
-        "subject": "Congratulations! Your Profile Has Been Shortlisted! \ud83c\udf89",
-        "snippet": "       Hey there,\u00a0 You've Been Shortlisted to Explore the World of AI! \u2705\u00a0  AI is transforming the world around us. And now, here's your opportunity to be a part of that transformation.\u00a0 Step Into the World of AI in Just 90 Minutes! \u00a0Join our  LIVE AIML Workshop, where you'll go beyond u",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
     },
     "gmail_29650": {
         "account": "gmail",
@@ -2662,5 +2530,101 @@
         "status": "CLASSIFIED",
         "category": "Important",
         "decision": "KEEP"
+    },
+    "gmail_29668": {
+        "account": "gmail",
+        "uid": "29668",
+        "timestamp": 1797412231,
+        "date_str": "2026-12-16 09:10:31+00:00",
+        "sender": "reports@loans.icici.bank.in",
+        "subject": "***** is the OTP to login to iLens.",
+        "snippet": "***** is the OTP to login to iLens. DO NOT disclose it to anyone.  Best Regards, ICICI Bank. ",
+        "status": "CLASSIFIED",
+        "category": "OTP",
+        "decision": "TRASH"
+    },
+    "gmail_29669": {
+        "account": "gmail",
+        "uid": "29669",
+        "timestamp": 1797419401,
+        "date_str": "2026-12-16 11:10:01+00:00",
+        "sender": "ChatGPT <noreply@email.openai.com>",
+        "subject": "Simplify tax preparation with ChatGPT",
+        "snippet": "<!DOCTYPE html> <html dir=\"ltr\"> <head>                     <meta charset=\"utf-8\">   <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\">   <title></title>   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">      <meta name=\"color-scheme\" content=\"light dark only\">",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29670": {
+        "account": "gmail",
+        "uid": "29670",
+        "timestamp": 1797419845,
+        "date_str": "2026-12-16 11:17:25+00:00",
+        "sender": "Policybazaar <info@engage.policybazaar.com>",
+        "subject": "Only 2 hours in hospital? Your claim may still be eligible.",
+        "snippet": "<!DOCTYPE html>  <html lang=\"en\"><head><title></title><meta content=\"text/html; charset=utf-8\" http-equiv=\"Content-Type\"/><meta content=\"width=device-width, initial-scale=1.0\" name=\"viewport\"/><!--[if mso]> <xml><w:WordDocument xmlns:w=\"urn:schemas-microsoft-com:office:word\"><w:DontUseAdvancedTyp",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29671": {
+        "account": "gmail",
+        "uid": "29671",
+        "timestamp": 1797426115,
+        "date_str": "2026-12-16 13:01:55+00:00",
+        "sender": "ICICI Life Insurance",
+        "subject": "How much life cover is right for you?",
+        "snippet": "To view this email message, open it in a program that understands HTML!  ",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29672": {
+        "account": "gmail",
+        "uid": "29672",
+        "timestamp": 1797437505,
+        "date_str": "2026-12-16 16:11:45+00:00",
+        "sender": "Team Policybazaar",
+        "subject": "Premium payment reminder - PayNow (Policy No : K4786093)",
+        "snippet": "                                                                                                                                                                                                                                              Its about future of your famil",
+        "status": "CLASSIFIED",
+        "category": "Important",
+        "decision": "KEEP"
+    },
+    "gmail_29673": {
+        "account": "gmail",
+        "uid": "29673",
+        "timestamp": 1797442046,
+        "date_str": "2026-12-16 17:27:26+00:00",
+        "sender": "ICICI Bank",
+        "subject": "Your Credit Card has more to tell\u2026",
+        "snippet": "To view this email message, open it in a program that understands HTML!  ",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29674": {
+        "account": "gmail",
+        "uid": "29674",
+        "timestamp": 1797443771,
+        "date_str": "2026-12-16 17:56:11+00:00",
+        "sender": "Fibe <notification@info.fibe.in>",
+        "subject": "ANNADURAI ",
+        "snippet": "<!DOCTYPE html>  <html dir=\"ltr\" lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"x-apple-disable-message-reformatting\"/><meta content=\"IE=edge\" http-equiv=\"X-UA-Compatible\"/><meta content=\"telephone=no\" name=\"format-detection\"/><title>Partner_Rej_29April</title><!--[if (mso 16)]>     <style ty",
+        "status": "CLASSIFIED",
+        "category": "Important",
+        "decision": "KEEP"
+    },
+    "gmail_29675": {
+        "account": "gmail",
+        "uid": "29675",
+        "timestamp": 1797456382,
+        "date_str": "2026-12-16 21:26:22+00:00",
+        "sender": "\"Indeed\" <donotreply@match.indeed.com>",
+        "subject": "Document Verification Executive @ Flosil group of companies corporate office",
+        "snippet": "Hi Rakesh,  Your background in customer service and current role in financial services could be a good match for the Document Verification Executive position at Flosil Group. This role offers a flexible schedule, health insurance, and the option to work from home. If you're interested in document au",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
     }
 }
