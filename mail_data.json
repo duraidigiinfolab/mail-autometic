@@ -1,76 +1,4 @@
 {
-    "gmail_29325": {
-        "account": "gmail",
-        "uid": "29325",
-        "timestamp": 1795147907,
-        "date_str": "2026-11-20 04:11:47+00:00",
-        "sender": "nse_alerts@nse.co.in",
-        "subject": "Funds/Securities Balance",
-        "snippet": "Could not extract body.",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29327": {
-        "account": "gmail",
-        "uid": "29327",
-        "timestamp": 1795167097,
-        "date_str": "2026-11-20 09:31:37+00:00",
-        "sender": "'INDmoney Indian Stocks' <transactions@transactions.indmoney.com>",
-        "subject": "Mandatory Annual Income Updation",
-        "snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html data-editor-version=\"2\" class=\"sg-campaigns\" xmlns=\"http://www.w3.org/*****/xhtml\"> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"> <meta name=\"viewport\" ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29329": {
-        "account": "gmail",
-        "uid": "29329",
-        "timestamp": 1795173653,
-        "date_str": "2026-11-20 11:20:53+00:00",
-        "sender": "ICICI Life Insurance <service@icicilife.com>",
-        "subject": "Annual Premium Paid Certificate for Tax Filing",
-        "snippet": "Could not extract body.",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29331": {
-        "account": "gmail",
-        "uid": "29331",
-        "timestamp": 1795177859,
-        "date_str": "2026-11-20 12:30:59+00:00",
-        "sender": "'INDmoney Indian Stocks' <transactions@transactions.indmoney.com>",
-        "subject": "Mandatory Annual Income Updation",
-        "snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html data-editor-version=\"2\" class=\"sg-campaigns\" xmlns=\"http://www.w3.org/*****/xhtml\"> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"> <meta name=\"viewport\" ",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29333": {
-        "account": "gmail",
-        "uid": "29333",
-        "timestamp": 1795184373,
-        "date_str": "2026-11-20 14:19:33+00:00",
-        "sender": "\"HDFC Bank\" <information@mailers.hdfcbank.bank.in>",
-        "subject": "\u26a0\ufe0f Non-maintenance charges may apply on A/c XX2661",
-        "snippet": "Check your account details and take action if required\ufe0f    ---------------------------------------------------------------------------- To view this message in HTML format, click here:  https://t13.mailers.hdfcbank.bank.in/r/?id=tdfdea587-*****-4da8-ba31-7d0854aff2c1,6430fd,54066a&p1=%40mj2fk2bovA",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
-    "gmail_29335": {
-        "account": "gmail",
-        "uid": "29335",
-        "timestamp": 1795192273,
-        "date_str": "2026-11-20 16:31:13+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "Mortgage Loan Application 773100139334: Reject Review",
-        "snippet": "Could not extract body.",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
     "gmail_29338": {
         "account": "gmail",
         "uid": "29338",
@@ -2159,18 +2087,6 @@
         "category": "Important",
         "decision": "KEEP"
     },
-    "gmail_29688": {
-        "account": "gmail",
-        "uid": "29688",
-        "timestamp": 1797580160,
-        "date_str": "2026-12-18 07:49:20+00:00",
-        "sender": "\"Zype\" <notification@mailer.getzype.com>",
-        "subject": "No Hidden Fees and No Extra Charges",
-        "snippet": "<!doctype html><html xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" lang=\"en\"><head><title></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><!--[if mso]> <xml><w:Wo",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
     "gmail_29689": {
         "account": "gmail",
         "uid": "29689",
@@ -2254,42 +2170,6 @@
         "status": "CLASSIFIED",
         "category": "Important",
         "decision": "KEEP"
-    },
-    "gmail_29699": {
-        "account": "gmail",
-        "uid": "29699",
-        "timestamp": 1797604687,
-        "date_str": "2026-12-18 14:38:07+00:00",
-        "sender": "CRED",
-        "subject": "introducing, never late guarantee",
-        "snippet": "                                                                                                                                                                                                                                                                                                            ",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
-    "gmail_29700": {
-        "account": "gmail",
-        "uid": "29700",
-        "timestamp": 1797611598,
-        "date_str": "2026-12-18 16:33:18+00:00",
-        "sender": "\"AI Inner Circle\" <aiinnercircle@mail.beehiiv.com>",
-        "subject": "Claude can now type for you in almost any app \ud83c\udf99\ufe0f",
-        "snippet": "View image: (https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/*****-c3d3-447d-81fb-f75104a9c784/bee_AIIC.png?t=1780567280) Caption:   View image: (https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,q",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
-    "gmail_29701": {
-        "account": "gmail",
-        "uid": "29701",
-        "timestamp": 1797624860,
-        "date_str": "2026-12-18 20:14:20+00:00",
-        "sender": "Fibe <notification@info.fibe.in>",
-        "subject": "Why Wait? Your Next Loan is ",
-        "snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">  <html dir=\"ltr\" lang=\"en\"><head><meta charset=\"utf-8\"/><meta name=\"x-apple-disable-message-reformatting\"/><meta content=\"IE=edge\" http-equiv=\"X-UA-Compatible\"/><meta content=\"",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
     },
     "gmail_29702": {
         "account": "gmail",
@@ -2494,5 +2374,53 @@
         "status": "CLASSIFIED",
         "category": "Marketing",
         "decision": "TRASH"
+    },
+    "gmail_29719": {
+        "account": "gmail",
+        "uid": "29719",
+        "timestamp": 1797748157,
+        "date_str": "2026-12-20 06:29:17+00:00",
+        "sender": "\"Zype\" <notification@mailer.getzype.com>",
+        "subject": "Get an instant access to loan",
+        "snippet": "<!doctype html><html xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" lang=\"en\"><head><title></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><!--[if mso]> <xml><w:Wo",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29720": {
+        "account": "gmail",
+        "uid": "29720",
+        "timestamp": 1797766132,
+        "date_str": "2026-12-20 11:28:52+00:00",
+        "sender": "Stable Money <announcements@stablemoney.in>",
+        "subject": "Her money. Her call. ",
+        "snippet": "<!DOCTYPE html>  <html lang=\"en\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\"> <head> <title></title> <meta content=\"text/html; charset=utf-8\" http-equiv=\"Content-Type\"/> <meta content=\"width=device-width,initial-scale=1\" name=\"viewport\"/> <!--[if ",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29721": {
+        "account": "gmail",
+        "uid": "29721",
+        "timestamp": 1797766958,
+        "date_str": "2026-12-20 11:42:38+00:00",
+        "sender": "ChatGPT <noreply@email.openai.com>",
+        "subject": "Tailor your application to the job",
+        "snippet": "<!DOCTYPE html> <html dir=\"ltr\"> <head>                     <meta charset=\"utf-8\">   <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\">   <title></title>   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">      <meta name=\"color-scheme\" content=\"light dark only\">",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29722": {
+        "account": "gmail",
+        "uid": "29722",
+        "timestamp": 1797770649,
+        "date_str": "2026-12-20 12:44:09+00:00",
+        "sender": "\"HDFC Bank\" <information@mailers.hdfcbank.bank.in>",
+        "subject": "\u26a0\ufe0f Non-maintenance charges may apply on A/c XX2661",
+        "snippet": "Check your account details and take action if required\ufe0f    ---------------------------------------------------------------------------- To view this message in HTML format, click here:  https://t13.mailers.hdfcbank.bank.in/r/?id=tfa8852c0-4c84-4b0d-a40c-3562c44c18ae,6cb01b,5daada&p1=%40mSDg%2BBPa",
+        "status": "CLASSIFIED",
+        "category": "Important",
+        "decision": "KEEP"
     }
 }
