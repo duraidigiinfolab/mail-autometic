@@ -1,40 +1,4 @@
 {
-    "gmail_29381": {
-        "account": "gmail",
-        "uid": "29381",
-        "timestamp": 1795583395,
-        "date_str": "2026-11-25 05:09:55+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "***** is the OTP to login to iLens.",
-        "snippet": "***** is the OTP to login to iLens. DO NOT disclose it to anyone.  Best Regards, ICICI Bank. ",
-        "status": "CLASSIFIED",
-        "category": "OTP",
-        "decision": "KEEP"
-    },
-    "gmail_29382": {
-        "account": "gmail",
-        "uid": "29382",
-        "timestamp": 1795605453,
-        "date_str": "2026-11-25 11:17:33+00:00",
-        "sender": "reports@loans.icici.bank.in",
-        "subject": "***** is the OTP to login to iLens.",
-        "snippet": "***** is the OTP to login to iLens. DO NOT disclose it to anyone.  Best Regards, ICICI Bank. ",
-        "status": "CLASSIFIED",
-        "category": "OTP",
-        "decision": "KEEP"
-    },
-    "gmail_29383": {
-        "account": "gmail",
-        "uid": "29383",
-        "timestamp": 1795606570,
-        "date_str": "2026-11-25 11:36:10+00:00",
-        "sender": "HDFC Bank <information@hdfcbank.bank.in>",
-        "subject": "Important notice: Maintain the required Average Balance (AMB) to avoid charges",
-        "snippet": "Hello, If your email software can't display HTML emails. You can view the newsletter by clicking here: https://trkp.aclemails.com/c/v2/v/2/d2211ea41f6b24c8.7513e0a0d107abce.7b0bdf48bd945c7f5aa63a44b573.b47a70ac5c1474e1c695.0bc2.c3ba48924ff1.f19580568704.6b64c6f251f5.1253c2e78f11.929c6e/19d3f6f4986",
-        "status": "CLASSIFIED",
-        "category": "Important",
-        "decision": "KEEP"
-    },
     "gmail_29387": {
         "account": "gmail",
         "uid": "29387",
@@ -2015,18 +1979,6 @@
         "category": "Important",
         "decision": "KEEP"
     },
-    "gmail_29742": {
-        "account": "gmail",
-        "uid": "29742",
-        "timestamp": 1798005095,
-        "date_str": "2026-12-23 05:51:35+00:00",
-        "sender": "\"Zype\" <notification@mailer.getzype.com>",
-        "subject": "RAKESH, your Zype loan is a few steps away",
-        "snippet": "<!doctype html><html xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" lang=\"en\"><head><title></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><!--[if mso]> <xml><w:Wo",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
     "gmail_29743": {
         "account": "gmail",
         "uid": "29743",
@@ -2038,30 +1990,6 @@
         "status": "CLASSIFIED",
         "category": "Important",
         "decision": "KEEP"
-    },
-    "gmail_29744": {
-        "account": "gmail",
-        "uid": "29744",
-        "timestamp": 1798016108,
-        "date_str": "2026-12-23 08:55:08+00:00",
-        "sender": "Team OneCard <notify@getonecard.app>",
-        "subject": "We heard you: Rewards at ALL stores!",
-        "snippet": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/*****/xhtml\"> <head> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" /> <meta name=\"viewport\" content=\"width=device-width, in",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
-    "gmail_29745": {
-        "account": "gmail",
-        "uid": "29745",
-        "timestamp": 1798019752,
-        "date_str": "2026-12-23 09:55:52+00:00",
-        "sender": "Groww <noreply@groww.in>",
-        "subject": "What's new on Groww: December edition",
-        "snippet": "Could not extract body.",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
     },
     "gmail_29747": {
         "account": "gmail",
@@ -2110,30 +2038,6 @@
         "status": "CLASSIFIED",
         "category": "Important",
         "decision": "KEEP"
-    },
-    "gmail_29751": {
-        "account": "gmail",
-        "uid": "29751",
-        "timestamp": 1798052703,
-        "date_str": "2026-12-23 19:05:03+00:00",
-        "sender": "ICICI Bank",
-        "subject": "Now transfer up to \u20b91 crore per day on iMobile",
-        "snippet": "To view this email message, open it in a program that understands HTML!  ",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
-    },
-    "gmail_29752": {
-        "account": "gmail",
-        "uid": "29752",
-        "timestamp": 1798045871,
-        "date_str": "2026-12-23 17:11:11+00:00",
-        "sender": "ICICI Life Insurance <service@icicilife.com>",
-        "subject": "Making Har Kal Aasaan, One Story at a Time. Watch Our Latest Term\r\n Plan Film!",
-        "snippet": "Could not extract body.",
-        "status": "CLASSIFIED",
-        "category": "Marketing",
-        "decision": "TRASH"
     },
     "gmail_29753": {
         "account": "gmail",
@@ -2347,6 +2251,66 @@
         "sender": "\"AI Inner Circle\" <aiinnercircle@mail.beehiiv.com>",
         "subject": "ChatGPT can now make the sound for your videos \ud83d\udd0a",
         "snippet": "View image: (https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/*****-c3d3-447d-81fb-f75104a9c784/bee_AIIC.png?t=1780567280) Caption:   View image: (https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,q",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29771": {
+        "account": "gmail",
+        "uid": "29771",
+        "timestamp": 1798177396,
+        "date_str": "2026-12-25 05:43:16+00:00",
+        "sender": "\"Zype\" <notification@mailer.getzype.com>",
+        "subject": "Your Zype offer has expired. Reapply now!",
+        "snippet": "<!doctype html><html xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" lang=\"en\"><head><title></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><!--[if mso]> <xml><w:Wo",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29772": {
+        "account": "gmail",
+        "uid": "29772",
+        "timestamp": 1798184039,
+        "date_str": "2026-12-25 07:33:59+00:00",
+        "sender": "ICICI Life Insurance <Renewals@icicilife.com>",
+        "subject": "A Joyful Season to Save: Renew Your Policy with 0% GST",
+        "snippet": "Could not extract body.",
+        "status": "CLASSIFIED",
+        "category": "Important",
+        "decision": "KEEP"
+    },
+    "gmail_29773": {
+        "account": "gmail",
+        "uid": "29773",
+        "timestamp": 1798196633,
+        "date_str": "2026-12-25 11:03:53+00:00",
+        "sender": "\"nse_alerts\" <nse_alerts@nse.co.in>",
+        "subject": "Funds/Securities Balance",
+        "snippet": "<html>  <head></head>  <body> \t<p>Dear Investor,</p> \t<p>With reference to NSE circulars NSE/INSP/***** dated December 17, *****, and NSE/INSP/***** dated December 28, *****, Trading members are required to upload clients' securities balance on a daily basis.</p> \t<p>Further, with reference to ",
+        "status": "CLASSIFIED",
+        "category": "Important",
+        "decision": "KEEP"
+    },
+    "gmail_29774": {
+        "account": "gmail",
+        "uid": "29774",
+        "timestamp": 1798131274,
+        "date_str": "2026-12-24 16:54:34+00:00",
+        "sender": "communications@nsdl.co.in",
+        "subject": "NSDL Newsletter - The Financial Kaleidoscope - December ***** : The\r\n Confidence Epidemic",
+        "snippet": "Could not extract body.",
+        "status": "CLASSIFIED",
+        "category": "Marketing",
+        "decision": "TRASH"
+    },
+    "gmail_29775": {
+        "account": "gmail",
+        "uid": "29775",
+        "timestamp": 1798233741,
+        "date_str": "2026-12-25 21:22:21+00:00",
+        "sender": "\"Indeed\" <donotreply@match.indeed.com>",
+        "subject": "BPO voice process @ AB Systems",
+        "snippet": "Hi Rakesh,  Your customer service background could be a great match for this BPO voice process role. With a flexible schedule and remote work, this position at AB Systems offers an opportunity to leverage your skills. Interested? Feel free to apply now or view the job description for more details.  ",
         "status": "CLASSIFIED",
         "category": "Marketing",
         "decision": "TRASH"
